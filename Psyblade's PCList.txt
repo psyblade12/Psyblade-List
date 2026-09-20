@@ -316,6 +316,7 @@ voz.vn##.adsbypubpower
 voz.vn##.message:has(div[class*="div-pw"])
 voz.vn##div.message--post
 voz.vn##div[id^="floating-ad-wrapper-"]
+voz.vn##div[class*="adSlot"]
 
 vtv.vn##.bg-dark.knswli-object-wrapper > .clearfix
 
