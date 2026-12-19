@@ -280,6 +280,7 @@ voz.vn##.adsbypubpower
 voz.vn##.message:has(div[class*="div-pw"])
 voz.vn##div[id^="floating-ad-wrapper-"]
 voz.vn##div[class*="adSlot"]
+voz.vn##div.samBannerUnit
 
 vnexpress.net###ads_large_detail
 vnexpress.net##.inner_ads
