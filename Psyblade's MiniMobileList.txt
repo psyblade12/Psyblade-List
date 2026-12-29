@@ -145,6 +145,7 @@ m.facebook.com##.storyStream > article[id^="u_"].storyAggregation
 m.facebook.com###_kb_gotomessenger
 facebook.com##+js(aeld, /blur|focus|afterblur|mousemove|visibilitychange/)
 
+
 fandom.com##.article-featured-video__player
 fandom.com##[class*="ad-slot-placeholder"]
 ||jwplayer.com^$domain=fandom.com
@@ -269,6 +270,7 @@ truyentranhlh.net##.mobile_hidden
 truyentranhlh.net##[src*="https://discord.com/"]
 
 tuoitre.vn##.leaderboardtop
+tuoitre.vn##div[id^="banner-"]
 
 urbandictionary.com##.da-panel
 urbandictionary.com##.mug-ad
@@ -281,7 +283,7 @@ voz.vn##.adsbypubpower
 voz.vn##.message:has(div[class*="div-pw"])
 voz.vn##div[id^="floating-ad-wrapper-"]
 voz.vn##div[class*="adSlot"]
-voz.vn##div.samBannerUnit
+voz.vn##.samBannerUnit
 
 vnexpress.net###ads_large_detail
 vnexpress.net##.inner_ads
