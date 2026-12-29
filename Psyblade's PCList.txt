@@ -131,7 +131,8 @@ facebook.com##.rhcFooter
 facebook.com###pagelet_canvas_nav_content:has(span:has-text(Gaming Video))
 facebook.com##[role="feed"] span[id] a[href="#"]>span>span, [role="feed"] span[id] a[href="#"]>span>b:not(:has-text(/(\s|\d|^$)/)):upward([role="feed"]>div)
 --Current FB filter
-www.facebook.com##[role=feed] span[id]>span[class]:first-child+span:not([class]) a[href^="?__cft__[0]="][href*="&__tn__=%2CP-R"]:upward([role=feed]>div, [role=feed]>span)
+facebook.com##[role=feed] span[id]>span[class]:first-child+span:not([class]) a[href^="?__cft__[0]="][href*="&__tn__=%2CP-R"]:upward([role=feed]>div, [role=feed]>span)
+facebook.com##+js(aeld, /blur|focus|afterblur|mousemove|visibilitychange/)
 
 foody.vn##[id*="banner"]
 foody.vn##.banner-header-top.foody-banner.foody-wapper
@@ -281,6 +282,7 @@ tuoitre.vn##.clearfix.bar-new
 tuoitre.vn##[src*="https://quangcao.tuoitre.vn/"]
 tuoitre.vn##.banner-top
 tuoitre.vn###LeaderBoardTop
+tuoitre.vn##div[id^="banner-"]
 
 truyen1.net##.float-ck
 truyen1.net##.social-box
@@ -317,6 +319,7 @@ voz.vn##.message:has(div[class*="div-pw"])
 voz.vn##div.message--post
 voz.vn##div[id^="floating-ad-wrapper-"]
 voz.vn##div[class*="adSlot"]
+voz.vn##.samBannerUnit
 
 vtv.vn##.bg-dark.knswli-object-wrapper > .clearfix
 
